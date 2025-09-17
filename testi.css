@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: hsl(260, 100%, 95%);
+    display: flex;
+    margin: 40px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.container {
+    width: 80%;
+    height: 550px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: auto auto auto auto;
+    grid-template-rows: auto auto;
+} 
+.one {
+    color: hsl(0, 0%, 100%);
+    overflow: hidden;
+    grid-column: 1/3;
+    grid-row: 1/2;
+    background:  hsl(263, 55%, 52%) url(images/bg-pattern-quotation.svg) no-repeat;
+    background-position: top right 35px;
+}
+.two { 
+    background-color: hsl(218, 16%, 38%);
+    overflow: hidden;
+    color:  white;
+    grid-column: 3/4;
+}
+.three {
+    background-color: hsl(0, 0%, 100%);
+    overflow: hidden;
+    grid-column: 1/2;
+    grid-row: 2/3;
+
+}
+.four {
+    background-color: hsl(219, 29%, 14%);
+    overflow: hidden;
+    color: white;
+    grid-column: 2/4;
+
+}
+.five {
+    background-color: hsl(0, 0%, 100%);
+    overflow: hidden;
+    grid-row: 1/3;
+    grid-column: 4/5;
+    
+}
+img{
+    display: flex;
+    width: 35px;
+    border-radius: 70px;
+    border: solid 2px rgba(255, 255, 255, 0.176);
+}
+.you{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.do {
+    display: flex;
+    flex-direction: column;
+}
+.dog {
+    display: flex;
+    flex-direction: column;
+}
+.it {
+    color: hsl(219, 29%, 14%);
+}
+p {
+    color: hsl(214, 17%, 92%);
+    margin-left: 10px;
+    margin-top: 25px;
+}
+.ot {
+    margin-left: 18px;
+}
+.das {
+    margin-bottom: 50px;
+}
